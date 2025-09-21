@@ -1,0 +1,103 @@
+.auth-wrapper {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fff;
+}
+
+.auth-box {
+  width: 350px;
+  padding: 2rem;
+}
+
+.logo img {
+  width: 40px;
+  margin-bottom: 1rem;
+}
+
+.auth-box h2 {
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+.auth-box p {
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.auth-box form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-box input {
+  padding: 12px;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.auth-box input:focus {
+  outline: none;
+  border-color: #198754;
+}
+
+.auth-box button {
+  background: linear-gradient(90deg, #198754, #11613c);
+  color: #fff;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.auth-box button:hover {
+  background: linear-gradient(90deg, #146c43, #0f4d2d);
+}
+
+.switch-text {
+  margin-top: 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+}
+
+.switch-text span {
+  color: #198754;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.auth-right {
+  flex: 1;
+  background: linear-gradient(135deg, #003d1f, #046b3b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+.banner-text {
+  text-align: center;
+  max-width: 400px;
+}
+
+.banner-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.banner-text h2 {
+  font-size: 1.5rem;
+  font-weight: 300;
+}
